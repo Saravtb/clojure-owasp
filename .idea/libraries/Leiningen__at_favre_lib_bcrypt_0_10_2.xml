@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Leiningen: at.favre.lib/bcrypt:0.10.2">
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/at/favre/lib/bcrypt/0.10.2/bcrypt-0.10.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
